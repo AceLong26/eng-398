@@ -730,6 +730,96 @@
       <link target="#s7-w35 #w169"/>
       <link target="#s7-w36 #w170"/>
       <link target="#s7-w37 #w171"/>
+      <!-- s8 <-> t9 -->
+      <link target="#s8-w1 #w220"/>
+      <link target="#s8-w2 #w222"/>
+      <link target="#s8-w3 #w221"/>
+      <link target="#s8-w4 #w224"/>
+      <link target="#s8-w5 #w225"/>
+      <link target="#s8-w6 #w226"/>
+      <link target="#s8-w7 #w227"/>
+      <link target="#s8-w8 #w229"/>
+      <link target="#s8-w9 #w228"/>
+      <link target="#s8-w10 #w230"/>
+      <link target="#s8-w11 #w231"/>
+      <link target="#s8-w12 #w232"/>
+      <link target="#s8-w13 #w233"/>
+      <link target="#s8-w14 #w234"/>
+      <link target="#s8-w15 #w235"/>
+      <link target="#s8-w16 #w236"/>
+      <link target="#s8-w17 #w237"/>
+      <link target="#s8-w18 #w238"/>
+      <link target="#s8-w19 #w239"/>
+      <link target="#s8-w20 #w240"/>
+      <link target="#s8-w21 #w241"/>
+      <link target="#s8-w22 #w242"/>
+      <link target="#s8-w23 #w244"/>
+      <link target="#s8-w24 #w245"/>
+      <link target="#s8-w25 #w246"/>
+      <link target="#s8-w26 #w247"/>
+      <link target="#s8-w27 #w248"/>
+      <link target="#s8-w28 #w249"/>
+      <link target="#s8-w29 #w250"/>
+      <link target="#s8-w30 #w252"/>
+      <link target="#s8-w31 #w253"/>
+      <link target="#s8-w32 #w251"/>
+
+      <!-- s9 <-> t10 -->
+      <link target="#s9-w1 #w254"/>
+      <link target="#s9-w2 #w255"/>
+      <link target="#s9-w3 #w257"/>
+      <link target="#s9-w4 #w256"/>
+      <link target="#s9-w5 #w261"/>
+      <link target="#s9-w6 #w259 #w258"/>
+      <link target="#s9-w7 #w260"/>
+      <link target="#s9-w8 #w261"/>
+      <link target="#s9-w9 #w258"/>
+      <link target="#s9-w10 #w260"/>
+      <link target="#s9-w11 #w261"/>
+      <link target="#s9-w12 #w262"/>
+      <link target="#s9-w13 #w263"/>
+      <link target="#s9-w14 #w261"/>
+      <link target="#s9-w15 #w264"/>
+
+      <!-- s10 <-> t11 -->
+      <link target="#s10-w1 #w265"/>
+      <link target="#s10-w2 #w266"/>
+      <link target="#s10-w3 #w268"/>
+      <link target="#s10-w4 #w269"/>
+      <link target="#s10-w5 #w270"/>
+      <link target="#s10-w6 #w273"/>
+      <link target="#s10-w7 #w271"/>
+      <link target="#s10-w8 #w274"/>
+      <link target="#s10-w9 #w275"/>
+      <link target="#s10-w10 #w276"/>
+      <link target="#s10-w11 #w277"/>
+      <link target="#s10-w12 #w278"/>
+      <link target="#s10-w13 #w279"/>
+      <link target="#s10-w14 #w279"/>
+      <link target="#s10-w15 #w280"/>
+      <link target="#s10-w16 #w281"/>
+      <link target="#s10-w17 #w282"/>
+      <link target="#s10-w18 #w283"/>
+      <link target="#s10-w19 #w284"/>
+      <link target="#s10-w20 #w285"/>
+      <link target="#s10-w21 #w287"/>
+      <link target="#s10-w22 #w286"/>
+      <link target="#s10-w23 #w287"/>
+      <link target="#s10-w24 #w288"/>
+      <link target="#s10-w25 #w289"/>
+      <link target="#s10-w26 #w290"/>
+      <link target="#s10-w27 #w291"/>
+      <link target="#s10-w28 #w292"/>
+      <link target="#s10-w29 #w293"/>
+      <link target="#s10-w30 #w294"/>
+      <link target="#s10-w31 #w295"/>
+      <link target="#s10-w32 #w296"/>
+      <link target="#s10-w33 #w297"/>
+      <link target="#s10-w34 #w298"/>
+      <link target="#s10-w35 #w299"/>
+      <link target="#s10-w36 #w300"/>
+      <link target="#s10-w37 #w302"/>
+      <link target="#s10-w38 #w301"/>
     </linkGrp>
   </standOff>
 </TEI>

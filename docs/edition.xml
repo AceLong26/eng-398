@@ -5,7 +5,14 @@
       <titleStmt>
         <title>Merged Translation Alignment: Louis XVI's Letter to the Assemblée Nationale (31 December 1791)</title>
         <author key="Louis_XVI">Louis XVI, King of France (1754–1793)</author>
-        <editor>Ace Long</editor>
+        <respStmt>
+          <resp>Translated and Annotated by</resp>
+          <name xml:id="editor">Ace Long</name>
+        </respStmt>
+        <respStmt>
+          <resp>AI-assisted orthographic regularization and abbreviation expansion</resp>
+          <name xml:id="gemini">Gemini</name>
+        </respStmt>
       </titleStmt>  
       <publicationStmt>
         <publisher>St. Francis Xavier University</publisher>

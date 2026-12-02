@@ -25,6 +25,14 @@
       <sourceDesc>
       </sourceDesc>
     </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <correction><p>No silent fixes; abbr and orig kept.</p></correction>
+        <normalization><p>Accents restored; 31 xbre - décembre.</p></normalization>
+        <interpretation><p>UD UPOS + lemma; AI pass human-checked.</p></interpretation>
+      </editorialDecl>
+
+      </encodingDesc>
   </teiHeader>
   <facsimile>
     <surface xml:id="Front_page" ulx="0" uly="0" lrx="1590" lry="2000">
@@ -35,7 +43,12 @@
     </surface>
   </facsimile>
   <text>
-
+    <front>
+      <div type="introduction">
+        <head>Introduction</head>
+        <p>…</p>
+      </div>
+    </front>
     <body>
       <div type="transcription" xml:lang="fr">
 <pb n="1" facs="#Front_page" />
@@ -344,6 +357,15 @@
       </p>
       </div>
     </body>
+    <back> <div type="bibliography"><head>sources</head>
+    <listBibl>
+            <bibl xml:id="bib_avais"> <ref target="https://www.cnrtl.fr/definition/avais"></ref> <date when="2026-11-27">November 27, 2026</date> <title>avais</title></bibl>
+            <bibl xml:id="bib_leopold_ii"> <ref target="https://www.wikidata.org/wiki/Q151321"></ref> <date when="2026-11-27">November 27, 2026</date> <title> Leopold II, Holy Roman Emperor</title> </bibl>
+            <bibl xml:id="bib_treir"> <ref target="https://www.wikidata.org/wiki/Q1794352"></ref> <date when="2026-11-27">November 27, 2026</date> <title> Elector of Trier</title> </bibl>
+
+    </listBibl>
+    </div>
+  </back>
   </text>
   <standOff>
     <linkGrp type="translation-alignment" resp="#editor">
@@ -679,13 +701,13 @@
       <link target="#s10-w38 #w301"/>
     </linkGrp>
     <note xml:id="n1" type="philological" target="#s5-w2" resp="#editor">The original text reads <quote>"j'avois" </quote> (I had), but the editor has corrected it to "j'avais" (I had), to conform wtih modren spelling convetions.
-      <bibl ref="https://www.cnrtl.fr/definition/avais"> CNRTL. November 27, 2026 <title>avais</title></bibl>
+      <bibl corresp="#bib_avais"> <title>avais</title></bibl>
       </note>
    <note xml:id="n2" type="historical" target="#s5-w11" resp="#editor">The text reads <quote>"l'Empereur"</quote> which refers to the Holy Roman Emperor, Leopold II 
-      <bibl ref="https://www.wikidata.org/wiki/Q151321"> wikidata. November 27, 2026 <title> Leopold II, Holy Roman Emperor</title> </bibl>
+      <bibl corresp="#bib_leopold_ii"> <title> Leopold II, Holy Roman Emperor</title> </bibl>
     </note>
 <note xml:id="n3" type="intertextual" target="#s10-w10 #s10-w11 #s10-w12 #s10-w13 #s10-w14 #s10-w15 #s10-w16" resp="#editor">The text reads <quote>"à l'époque que j'ai fixée "</quote> which refers to the time something was changed outside of this doctument.
-  <bibl ref="https://www.wikidata.org/wiki/Q1794352"> wikidata. November 19, 2026 <title> Elector of Trier</title> </bibl>
+      <bibl corresp="#bib_treir"> <title> Elector of Trier</title> </bibl>
     </note>
   </standOff>
 </TEI>

@@ -106,7 +106,8 @@
         <w xml:id="s5-w7" lemma="le" pos="DET" msd="Definite=Def|Gender=Masc|Number=Plur|PronType=Art">les</w>
         <w xml:id="s5-w8" lemma="sentiment" pos="NOUN" msd="Gender=Masc|Number=Plur"><choice><orig>sentimens</orig><reg resp="#gemini">sentiments</reg></choice></w>
         <w xml:id="s5-w9" lemma="de" pos="ADP">de</w>
-        <w xml:id="s5-w10" lemma="le" pos="DET" msd="Definite=Def|Gender=Masc|Number=Sing|PronType=Art">l'</w><w xml:id="s5-w11" lemma="Empereur" pos="PROPN" msd="Gender=Masc|Number=Sing">Empereur</w>
+        <w xml:id="s5-w10" lemma="le" pos="DET" msd="Definite=Def|Gender=Masc|Number=Sing|PronType=Art">l'</w>
+        <w xml:id="s5-w11" lemma="Empereur" pos="PROPN" msd="Gender=Masc|Number=Sing">Empereur</w>
         <w xml:id="s5-w12" lemma="et" pos="CCONJ">et</w>
         <w xml:id="s5-w13" lemma="sur" pos="ADP">sur</w>
         <w xml:id="s5-w14" lemma="son" pos="DET" msd="Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs">son</w>
@@ -671,10 +672,13 @@
       <link target="#s10-w38 #w301"/>
     </linkGrp>
     <note xml:id="n1" type="philological" target="#s5-w2" resp="#editor">The original text reads <quote>"j'avois" </quote> (I had), but the editor has corrected it to "j'avais" (I had), to conform wtih modren spelling convetions.
-      <bibl>
-        <title>British Library, Zweig MS 169</title>,
-        <ref target="https://searcharchives.bl.uk/catalog/040-001945929">British Library Catalogue</ref>
-      </bibl>
+      <bibl ref="https://www.cnrtl.fr/definition/avais"> CNRTL. November 27, 2026 <title>avais</title></bibl>
+      </note>
+   <note xml:id="n2" type="historical" target="#s5-w11" resp="#editor">The text reads <quote>"l'Empereur"</quote> which refers to the Holy Roman Emperor, Leopold II 
+      <bibl ref="https://www.wikidata.org/wiki/Q151321"> wikidata. November 27, 2026 <title> Leopold II, Holy Roman Emperor</title> </bibl>
+    </note>
+<note xml:id="n3" type="intertextual" target="#s10-w10 #s10-w11 #s10-w12 #s10-w13 #s10-w14 #s10-w15 #s10-w16" resp="#editor">The text reads <quote>"à l'époque que j'ai fixée "</quote> which refers to the time something was changed outside of this doctument.
+  <bibl ref="https://www.wikidata.org/wiki/Q1794352"> wikidata. November 19, 2026 <title> Elector of Trier</title> </bibl>
     </note>
   </standOff>
 </TEI>

@@ -37,9 +37,9 @@
   <facsimile>
     <surface xml:id="Front_page" ulx="0" uly="0" lrx="1590" lry="2000">
       <graphic url="default.jpg"/>
-      <zone type="Heading" ulx="506" uly="78" lrx="1590" lry="2000"/>
-      <zone type="Date" ulx="300" uly="80" lrx="1590" lry="2000"/>
-      <zone type="Body" ulx="1360" uly="1634" lrx="1590" lry="2000"/>
+      <zone xml:id="zone_heading" type="Heading" ulx="420" uly="40" lrx="1170" lry="170"/>
+      <zone xml:id="zone_date" type="Date" ulx="300" uly="170" lrx="1290" lry="280"/>
+      <zone xml:id="zone_body" type="Body" ulx="80" uly="280" lrx="1510" lry="1940"/>
     </surface>
   </facsimile>
   <text>
@@ -53,7 +53,7 @@
       <div type="transcription" xml:lang="fr">
 <pb n="1" facs="#Front_page" />
       <p>
-        <s xml:id="s1">
+        <s xml:id="s1" facs="#zone_heading">
         <w xml:id="s1-w1" lemma="à" pos="ADP"><choice><orig>a</orig><reg>À</reg></choice></w>
         <w xml:id="s1-w2" lemma="le" pos="DET" msd="Definite=Def|Gender=Fem|Number=Sing|PronType=Art">l'</w>
         <w xml:id="s1-w3" lemma="assemblée" pos="NOUN" msd="Gender=Fem|Number=Sing">Assemblée</w>
@@ -63,7 +63,7 @@
         </p>
         
       <p>
-        <s xml:id="s2">
+        <s xml:id="s2" facs="#zone_date">
         <date when="1791-12-31">
           <w xml:id="s2-w1" lemma="31" pos="NUM" msd="NumType=Card">31</w>
           <w xml:id="s2-w2" lemma="décembre" pos="NOUN" msd="Gender=Masc|Number=Sing"><choice><abbr>xbre</abbr><expan>décembre</expan></choice></w>
@@ -73,7 +73,7 @@
       </p>
 
       <p>
-        <s xml:id="s3">
+        <s xml:id="s3" facs="#zone_body">
         <w xml:id="s3-w1" lemma="je" pos="PRON" msd="Number=Sing|Person=1|PronType=Prs">J'</w><w xml:id="s3-w2" lemma="avoir" pos="AUX" msd="Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin">ai</w>
         <w xml:id="s3-w3" lemma="charger" pos="VERB" msd="Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part"><choice><orig>charge</orig><reg resp="#gemini">chargé</reg></choice></w>
         <w xml:id="s3-w4" lemma="le" pos="DET" msd="Definite=Def|Gender=Masc|Number=Sing|PronType=Art">le</w>
@@ -101,7 +101,7 @@
         <w xml:id="s3-w27" lemma="Vienne" pos="PROPN" msd="Gender=Fem|Number=Sing">Vienne</w><pc pos="PUNCT">.</pc>
        </s>
 
-       <s xml:id="s4">
+       <s xml:id="s4" facs="#zone_body">
         <w xml:id="s4-w1" lemma="ce" pos="DET" msd="Gender=Masc|Number=Sing|PronType=Dem">Cet</w>
         <w xml:id="s4-w2" lemma="office" pos="NOUN" msd="Gender=Masc|Number=Sing">office</w>
         <w xml:id="s4-w3" lemma="je" pos="PRON" msd="Number=Sing|Person=1|PronType=Prs">je</w>
@@ -116,7 +116,7 @@
         <w xml:id="s4-w13" lemma="étonnement" pos="NOUN" msd="Gender=Masc|Number=Sing"><choice><orig>etonnement</orig><reg resp="#gemini">étonnement</reg></choice></w><pc pos="PUNCT">.</pc>
        </s>
        
-       <s xml:id="s5">
+       <s xml:id="s5" facs="#zone_body">
         <w xml:id="s5-w1" lemma="je" pos="PRON" msd="Number=Sing|Person=1|PronType=Prs">J'</w>
         <w xml:id="s5-w2" lemma="avoir" pos="VERB" msd="Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin"><choice><orig>avois</orig><reg resp="#gemini">avais</reg></choice></w>
         <w xml:id="s5-w3" lemma="droit" pos="NOUN" msd="Gender=Masc|Number=Sing">droit</w>
@@ -152,7 +152,7 @@
         <w xml:id="s5-w33" lemma="allié" pos="NOUN" msd="Gender=Masc|Number=Plur"><choice><orig>allies</orig><reg>alliés</reg></choice></w><pc pos="PUNCT">.</pc>
        </s>
 
-       <s xml:id="s6">
+       <s xml:id="s6" facs="#zone_body">
         <w xml:id="s6-w1" lemma="je" pos="PRON" msd="Number=Sing|Person=1|PronType=Prs">je</w>
         <w xml:id="s6-w2" lemma="ne" pos="ADV" msd="Polarity=Neg">ne</w>
         <w xml:id="s6-w3" lemma="pouvoir" pos="VERB" msd="Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin">peux</w>
@@ -222,7 +222,7 @@
       </p>
 
       <p>
-  <s xml:id="s7">
+  <s xml:id="s7" facs="#zone_body">
         <w xml:id="s7-w1" lemma="dans" pos="ADP">Dans</w>
         <w xml:id="s7-w2" lemma="le" pos="DET" msd="Definite=Def|Gender=Fem|Number=Sing|PronType=Art">la</w>
         <w xml:id="s7-w3" lemma="réponse" pos="NOUN" msd="Gender=Fem|Number=Sing"><choice><orig>reponse</orig><reg resp="#gemini">réponse</reg></choice></w>
@@ -258,7 +258,7 @@
         <w xml:id="s7-w37" lemma="exemple" pos="NOUN" msd="Gender=Masc|Number=Sing">exemple</w><pc pos="PUNCT">.</pc>
         </s>
 
-        <s xml:id="s8">
+        <s xml:id="s8" facs="#zone_body">
         <w xml:id="s8-w1" lemma="je" pos="PRON" msd="Number=Sing|Person=1|PronType=Prs">je</w>
         <w xml:id="s8-w2" lemma="lui" pos="PRON" msd="Gender=Masc|Number=Sing|Person=3|PronType=Prs">lui</w>
         <w xml:id="s8-w3" lemma="rappeler" pos="VERB" msd="Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin">rappelle</w>
@@ -295,7 +295,7 @@
         <w xml:id="s8-w32" lemma="autrichien" pos="ADJ" msd="Gender=Masc|Number=Plur">autrichiens</w><pc pos="PUNCT">.</pc>
         </s>
 
-        <s xml:id="s9">
+        <s xml:id="s9" facs="#zone_body">
         <w xml:id="s9-w1" lemma="enfin" pos="ADV">Enfin</w>
         <w xml:id="s9-w2" lemma="je" pos="PRON" msd="Number=Sing|Person=1|PronType=Prs">je</w>
         <w xml:id="s9-w3" lemma="lui" pos="PRON" msd="Gender=Masc|Number=Sing|Person=3|PronType=Prs">lui</w>
@@ -314,7 +314,7 @@
         <w xml:id="s9-w15" lemma="paix" pos="NOUN" msd="Gender=Fem|Number=Sing">paix</w><pc pos="PUNCT">.</pc>
         </s>
 
-        <s xml:id="s10">
+        <s xml:id="s10" facs="#zone_body">
         <w xml:id="s10-w1" lemma="mais" pos="CCONJ">mais</w>
         <w xml:id="s10-w2" lemma="en" pos="ADP">en</w>
         <lb n="22"/>
@@ -359,9 +359,21 @@
     </body>
     <back> <div type="bibliography"><head>sources</head>
     <listBibl>
-            <bibl xml:id="bib_avais"> <ref target="https://www.cnrtl.fr/definition/avais"></ref> <date when="2026-11-27">November 27, 2026</date> <title>avais</title></bibl>
-            <bibl xml:id="bib_leopold_ii"> <ref target="https://www.wikidata.org/wiki/Q151321"></ref> <date when="2026-11-27">November 27, 2026</date> <title> Leopold II, Holy Roman Emperor</title> </bibl>
-            <bibl xml:id="bib_treir"> <ref target="https://www.wikidata.org/wiki/Q1794352"></ref> <date when="2026-11-27">November 27, 2026</date> <title> Elector of Trier</title> </bibl>
+            <bibl xml:id="bib_facsimile">
+              <ref target="default.jpg"/>
+              <date when="1791-12-31">31 December 1791</date>
+              <title>Louis XVI: decree to the Assemblée législative, facsimile</title>
+            </bibl>
+            <bibl xml:id="bib_letter_1791">
+              <ref target="#s5-w11"/>
+              <date when="1791-12-31">31 December 1791</date>
+              <title>Louis XVI to the Assemblée nationale: original transcription</title>
+            </bibl>
+            <bibl xml:id="bib_emigrants_1791">
+              <ref target="#s10-w10 #s10-w20"/>
+              <date when="1791-12-31">31 December 1791</date>
+              <title>Louis XVI's 31 December 1791 passage on Trier and the fixed deadline</title>
+            </bibl>
 
     </listBibl>
     </div>
@@ -700,14 +712,17 @@
       <link target="#s10-w37 #w302"/>
       <link target="#s10-w38 #w301"/>
     </linkGrp>
-    <note xml:id="n1" type="philological" target="#s5-w2" resp="#editor">The original text reads <quote>"j'avois" </quote> (I had), but the editor has corrected it to "j'avais" (I had), to conform wtih modren spelling convetions.
-      <bibl corresp="#bib_avais"> <title>avais</title></bibl>
-      </note>
-   <note xml:id="n2" type="historical" target="#s5-w11" resp="#editor">The text reads <quote>"l'Empereur"</quote> which refers to the Holy Roman Emperor, Leopold II
-      <bibl corresp="#bib_leopold_ii"> <title> Leopold II, Holy Roman Emperor</title> </bibl>
+    <note xml:id="n1" type="philological" target="#s5-w2" resp="#editor">
+      In the diplomatic reading, the first-person imperfect is written as <quote>avois</quote>; the regularized reading expands it to “avais.” The witnessed letter form belongs to older French orthography, and the regularization restores modern spelling without changing tense or person.
+      <bibl corresp="#bib_facsimile"><ref target="default.jpg">Primary facsimile</ref><title>Louis XVI: decree to the Assemblée législative, 31 December 1791</title></bibl>
     </note>
-<note xml:id="n3" type="intertextual" target="#s10-w10 #s10-w11 #s10-w12 #s10-w13 #s10-w14 #s10-w15 #s10-w16" resp="#editor">The text reads <quote>"à l'époque que j'ai fixée "</quote> which refers to the time something was changed outside of this doctument.
-      <bibl corresp="#bib_treir"> <title> Elector of Trier</title> </bibl>
+    <note xml:id="n2" type="historical" target="#s5-w11" resp="#editor">
+      The lemma <quote>l'Empereur</quote> names the Holy Roman Emperor Leopold II, Louis XVI's brother-in-law and the monarch addressed in the king's protest about the Elector of Trier. This identification rests on the letter's date and its explicit reference to Vienna.
+      <bibl corresp="#bib_letter_1791"><ref target="#s5-w11">Primary letter passage</ref><title>Louis XVI to the Assemblée nationale, 31 December 1791</title></bibl>
+    </note>
+    <note xml:id="n3" type="intertextual" target="#s10-w10 #s10-w11 #s10-w12 #s10-w13 #s10-w14 #s10-w15 #s10-w16" resp="#editor">
+      The phrase <quote>à l'époque que j'ai fixée</quote> recurs as a deadline within the letter: earlier, the king says the Elector of Trier must satisfy the duties of justice and good neighbourliness; later, Louis XVI makes royal action contingent on what has not occurred by this fixed period.
+      <bibl corresp="#bib_emigrants_1791"><ref target="#s6-w33 #s10-w10">Primary letter: Trier and fixed deadline</ref><title>Louis XVI to the Assemblée nationale, 31 December 1791</title></bibl>
     </note>
   </standOff>
 </TEI>

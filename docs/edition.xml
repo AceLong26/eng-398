@@ -5,7 +5,14 @@
       <titleStmt>
         <title>Merged Translation Alignment: Louis XVI's Letter to the Assemblée Nationale (31 December 1791)</title>
         <author key="Louis_XVI">Louis XVI, King of France (1754–1793)</author>
-        <editor>Ace Long</editor>
+        <respStmt>
+          <resp>Translated and Annotated by</resp>
+          <name xml:id="editor">Ace Long</name>
+        </respStmt>
+        <respStmt>
+          <resp>AI-assisted orthographic regularization and abbreviation expansion</resp>
+          <name xml:id="gemini">Gemini</name>
+        </respStmt>
       </titleStmt>  
       <publicationStmt>
         <publisher>St. Francis Xavier University</publisher>
@@ -18,6 +25,14 @@
       <sourceDesc>
       </sourceDesc>
     </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <correction><p>No silent fixes; abbr and orig kept.</p></correction>
+        <normalization><p>Accents restored; 31 xbre - décembre.</p></normalization>
+        <interpretation><p>UD UPOS + lemma; AI pass human-checked.</p></interpretation>
+      </editorialDecl>
+
+      </encodingDesc>
   </teiHeader>
   <facsimile>
     <surface xml:id="Front_page" ulx="0" uly="0" lrx="1590" lry="2000">
@@ -28,7 +43,12 @@
     </surface>
   </facsimile>
   <text>
-
+    <front>
+      <div type="introduction">
+        <head>Introduction</head>
+        <p>…</p>
+      </div>
+    </front>
     <body>
       <div type="transcription" xml:lang="fr">
 <pb n="1" facs="#Front_page" />
@@ -106,7 +126,8 @@
         <w xml:id="s5-w7" lemma="le" pos="DET" msd="Definite=Def|Gender=Masc|Number=Plur|PronType=Art">les</w>
         <w xml:id="s5-w8" lemma="sentiment" pos="NOUN" msd="Gender=Masc|Number=Plur"><choice><orig>sentimens</orig><reg resp="#gemini">sentiments</reg></choice></w>
         <w xml:id="s5-w9" lemma="de" pos="ADP">de</w>
-        <w xml:id="s5-w10" lemma="le" pos="DET" msd="Definite=Def|Gender=Masc|Number=Sing|PronType=Art">l'</w><w xml:id="s5-w11" lemma="Empereur" pos="PROPN" msd="Gender=Masc|Number=Sing">Empereur</w>
+        <w xml:id="s5-w10" lemma="le" pos="DET" msd="Definite=Def|Gender=Masc|Number=Sing|PronType=Art">l'</w>
+        <w xml:id="s5-w11" lemma="Empereur" pos="PROPN" msd="Gender=Masc|Number=Sing">Empereur</w>
         <w xml:id="s5-w12" lemma="et" pos="CCONJ">et</w>
         <w xml:id="s5-w13" lemma="sur" pos="ADP">sur</w>
         <w xml:id="s5-w14" lemma="son" pos="DET" msd="Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs">son</w>
@@ -334,207 +355,17 @@
         <w xml:id="s10-w37" lemma="me" pos="PRON" msd="Number=Sing|Person=1|PronType=Prs">m'</w><w xml:id="s10-w38" lemma="empêcher" pos="VERB" msd="Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin"><choice><orig>empechera</orig><reg resp="#gemini">empêchera</reg></choice></w>
         </s>
       </p>
-      <p> 
-        <s xml:id="t1">
-          <w xml:id="w1">To</w>
-          <w xml:id="w2">the</w>
-          <w xml:id="w3">National</w>
-          <w xml:id="w4">Assembly</w>
-        </s>
-      </p>
-
-      <p>
-        <s xml:id="t2">
-          <w xml:id="w5">31</w>
-          <w xml:id="w6">December</w>
-          <w xml:id="w7">1791</w>
-        </s>
-      </p>
-
-      <p>
-        <s xml:id="t3">
-          <w xml:id="w8">I</w>
-          <w xml:id="w9">have</w>
-          <w xml:id="w10">instructed</w>
-          <w xml:id="w11">the</w>
-          <w xml:id="w12">minister</w>
-          <w xml:id="w13">of</w>
-          <w xml:id="w14">external</w>
-          <w xml:id="w15">affairs</w><pc>,</pc>
-          <w xml:id="w16">gentlemen</w><pc>,</pc>
-          <w xml:id="w17">to</w>
-          <w xml:id="w18">communicate</w>
-          <w xml:id="w19">to</w>
-          <w xml:id="w20">you</w>
-          <w xml:id="w21">the</w>
-          <w xml:id="w22">dispatch</w>
-          <w xml:id="w23">that</w>
-          <w xml:id="w24">the</w>
-          <w xml:id="w25">emperor</w>
-          <w xml:id="w26">had</w>
-          <w xml:id="w27">delivered</w>
-          <w xml:id="w28">to</w>
-          <w xml:id="w29">the</w>
-          <w xml:id="w30">ambassador</w>
-          <w xml:id="w31">of</w>
-          <w xml:id="w32">Fance</w>
-          <w xml:id="w33">in</w>
-          <w xml:id="w34">Vienna</w>
-        </s>
-      </p>
-
-      <p>
-        <s xml:id="t4">
-          <w xml:id="w35">This</w>
-          <w xml:id="w36">service</w>
-          <w xml:id="w37">have</w>
-          <w xml:id="w38">to</w>
-          <w xml:id="w39">say</w>
-          <w xml:id="w40">have</w>
-          <w xml:id="w41">caused</w>
-          <w xml:id="w42">me</w>
-          <w xml:id="w43">the</w>
-          <w xml:id="w44">greatest</w>
-          <w xml:id="w45">astonishment</w><pc>.</pc>
-        </s>
-
-        <s xml:id="t5">
-          <w xml:id="w46">I</w>
-          <w xml:id="w47">had</w>
-          <w xml:id="w48">the</w>
-          <w xml:id="w49">right</w>
-          <w xml:id="w50">to</w>
-          <w xml:id="w51">count</w>
-          <w xml:id="w52">on</w>
-          <w xml:id="w53">the</w>
-          <w xml:id="w54">Emperor's</w>
-          <w xml:id="w55">sentiments</w>
-          <w xml:id="w56">and</w>
-          <w xml:id="w57">on</w>
-          <w xml:id="w58">his</w>
-          <w xml:id="w59">desire</w>
-          <w xml:id="w60">to</w>
-          <w xml:id="w61">maintain</w>
-          <w xml:id="w62">with</w>
-          <w xml:id="w63">France</w>
-          <w xml:id="w64">the</w>
-          <w xml:id="w65">good</w>
-          <w xml:id="w66">understanding</w>
-          <w xml:id="w67">and</w>
-          <w xml:id="w68">all</w>
-          <w xml:id="w69">the</w>
-          <w xml:id="w70">relations</w>
-          <w xml:id="w71">that</w>
-          <w xml:id="w72">ought</w>
-          <w xml:id="w73">to</w>
-          <w xml:id="w74">prevail</w>
-          <w xml:id="w75">between</w>
-          <w xml:id="w76">two</w>
-          <w xml:id="w77">allies</w><pc>.</pc>
-        </s>
-        
-        <s xml:id="t6">
-          <w xml:id="w78">I</w>
-          <w xml:id="w79">like</w>
-          <w xml:id="w80">to</w>
-          <w xml:id="w81">persuade</w>
-          <w xml:id="w82">myself</w>
-          <w xml:id="w83">that</w>
-          <w xml:id="w84">he</w>
-          <w xml:id="w85">was</w>
-          <w xml:id="w86">misled</w>
-          <w xml:id="w87">as</w>
-          <w xml:id="w88">to</w>
-          <w xml:id="w89">the</w>
-          <w xml:id="w90">truth</w>
-          <w xml:id="w91">of</w>
-          <w xml:id="w92">the</w>
-          <w xml:id="w93">facts</w><pc>,</pc>
-          <w xml:id="w94">that</w>
-          <w xml:id="w95">he</w>
-          <w xml:id="w96">[saw/knew]</w>
-          <w xml:id="w97">that</w>
-          <w xml:id="w98">the</w>
-          <w xml:id="w99">Elector</w>
-          <w xml:id="w100">of</w>
-          <w xml:id="w101">Trier</w>
-          <w xml:id="w102">had</w>
-          <w xml:id="w103">fulfilled</w>
-          <w xml:id="w104">the</w>
-          <w xml:id="w105">duties</w>
-          <w xml:id="w106">of</w>
-          <w xml:id="w107">justice</w>
-          <w xml:id="w108">and</w>
-          <w xml:id="w109">good</w>
-          <w xml:id="w110">neighborliness</w><pc>,</pc>
-          <w xml:id="w111">and</w>
-          <w xml:id="w112">that</w>
-          <w xml:id="w113">nevertheless</w>
-          <w xml:id="w114">this</w>
-          <w xml:id="w115">prince</w>
-          <w xml:id="w116">had</w>
-          <w xml:id="w117">reason</w>
-          <w xml:id="w118">to</w>
-          <w xml:id="w119">fear</w>
-          <w xml:id="w120">that</w>
-          <w xml:id="w121">his</w>
-          <w xml:id="w122">states</w>
-          <w xml:id="w123">would</w>
-          <w xml:id="w124">be</w>
-          <w xml:id="w125">exposed</w>
-          <w xml:id="w126">to</w>
-          <w xml:id="w127">violence</w>
-          <w xml:id="w128">or</w>
-          <w xml:id="w129">to</w>
-          <w xml:id="w130">private</w>
-          <w xml:id="w131">incursions</w><pc>.</pc>
-        </s>
-
-        <s xml:id="t7">
-          <w xml:id="w132">So</w><pc>,</pc>
-          <w xml:id="w133">the</w>
-          <w xml:id="w134">response</w>
-          <w xml:id="w135">that</w>
-          <w xml:id="w136">i</w>
-          <w xml:id="w137">made</w>
-          <w xml:id="w138">to</w>
-          <w xml:id="w139">the</w>
-          <w xml:id="w140">Emperor</w><pc>,</pc>
-          <w xml:id="w141">i</w>
-          <w xml:id="w142">repeated</w>
-          <w xml:id="w143">to</w>
-          <w xml:id="w144">hime</w>
-          <w xml:id="w145">that</w>
-          <w xml:id="w146">i</w>
-          <w xml:id="w147">have</w>
-          <w xml:id="w148">nothing</w>
-          <w xml:id="w149">to</w>
-          <w xml:id="w150">ask</w>
-          <w xml:id="w151">for</w>
-          <w xml:id="w152">in</w>
-          <w xml:id="w153">all</w>
-          <w xml:id="w154">fairness</w>
-          <w xml:id="w155">to</w>
-          <w xml:id="w156">the</w>
-          <w xml:id="w157">Elector</w>
-          <w xml:id="w158">of</w>
-          <w xml:id="w159">Trier</w><pc>,</pc>
-          <w xml:id="w160">[there was]</w>
-          <w xml:id="w161">nothing</w>
-          <w xml:id="w162">of</w>
-          <w xml:id="w163">which</w>
-          <w xml:id="w164">the</w>
-          <w xml:id="w165">Emperor</w>
-          <w xml:id="w166">had</w>
-          <w xml:id="w167">not</w>
-          <w xml:id="w168">himself</w>
-          <w xml:id="w169">set</w>
-          <w xml:id="w170">the</w>
-          <w xml:id="w171">example</w><pc>.</pc>
-        </s>
-        </p>
-        </div>  
+      </div>
     </body>
+    <back> <div type="bibliography"><head>sources</head>
+    <listBibl>
+            <bibl xml:id="bib_avais"> <ref target="https://www.cnrtl.fr/definition/avais"></ref> <date when="2026-11-27">November 27, 2026</date> <title>avais</title></bibl>
+            <bibl xml:id="bib_leopold_ii"> <ref target="https://www.wikidata.org/wiki/Q151321"></ref> <date when="2026-11-27">November 27, 2026</date> <title> Leopold II, Holy Roman Emperor</title> </bibl>
+            <bibl xml:id="bib_treir"> <ref target="https://www.wikidata.org/wiki/Q1794352"></ref> <date when="2026-11-27">November 27, 2026</date> <title> Elector of Trier</title> </bibl>
+
+    </listBibl>
+    </div>
+  </back>
   </text>
   <standOff>
     <linkGrp type="translation-alignment" resp="#editor">
@@ -545,6 +376,10 @@
       <link target="#s5 #t5"/>
       <link target="#s6 #t6"/>
       <link target="#s7 #t7"/>
+      <link target="#s7 #t8"/>
+      <link target="#s8 #t9"/>
+      <link target="#s9 #t10"/>
+      <link target="#s10 #t11"/>
     </linkGrp>
     <linkGrp type="word-alignment" resp="#editor">
       <!-- s1 <-> t1 -->
@@ -734,7 +569,145 @@
       <link target="#s7-w35 #w169"/>
       <link target="#s7-w36 #w170"/>
       <link target="#s7-w37 #w171"/>
+
+      <!-- s7 <-> t8 -->
+      <link target="#s7-w1 #w172"/>
+      <link target="#s7-w2 #w173"/>
+      <link target="#s7-w3 #w174"/>
+      <link target="#s7-w4 #w175"/>
+      <link target="#s7-w5 #w176"/>
+      <link target="#s7-w6 #w177"/>
+      <link target="#s7-w7 #w178"/>
+      <link target="#s7-w8 #w179"/>
+      <link target="#s7-w9 #w180"/>
+      <link target="#s7-w10 #w181"/>
+      <link target="#s7-w11 #w184"/>
+      <link target="#s7-w12 #w182"/>
+      <link target="#s7-w13 #w185"/>
+      <link target="#s7-w14 #w186"/>
+      <link target="#s7-w15 #w188"/>
+      <link target="#s7-w16 #w187"/>
+      <link target="#s7-w17 #w191"/>
+      <link target="#s7-w18 #w189"/>
+      <link target="#s7-w19 #w192"/>
+      <link target="#s7-w20 #w199"/>
+      <link target="#s7-w21 #w196 #w197"/>
+      <link target="#s7-w22 #w198"/>
+      <link target="#s7-w23 #w200"/>
+      <link target="#s7-w24 #w201"/>
+      <link target="#s7-w25 #w202"/>
+      <link target="#s7-w26 #w203"/>
+      <link target="#s7-w27 #w204 #w205 #w206 #w207 #w208"/>
+      <link target="#s7-w28 #w209 #w210"/>
+      <link target="#s7-w29 #w211"/>
+      <link target="#s7-w30 #w212"/>
+      <link target="#s7-w31 #w215"/>
+      <link target="#s7-w32 #w214"/>
+      <link target="#s7-w33 #w213"/>
+      <link target="#s7-w34 #w213"/>
+      <link target="#s7-w35 #w216"/>
+      <link target="#s7-w36 #w217"/>
+      <link target="#s7-w37 #w218"/>
+
+      <!-- s8 <-> t9 -->
+      <link target="#s8-w1 #w219"/>
+      <link target="#s8-w2 #w221"/>
+      <link target="#s8-w3 #w220"/>
+      <link target="#s8-w4 #w223"/>
+      <link target="#s8-w5 #w224"/>
+      <link target="#s8-w6 #w225"/>
+      <link target="#s8-w7 #w226"/>
+      <link target="#s8-w8 #w228"/>
+      <link target="#s8-w9 #w227"/>
+      <link target="#s8-w10 #w229"/>
+      <link target="#s8-w11 #w230"/>
+      <link target="#s8-w12 #w231"/>
+      <link target="#s8-w13 #w232"/>
+      <link target="#s8-w14 #w233"/>
+      <link target="#s8-w15 #w234"/>
+      <link target="#s8-w16 #w235"/>
+      <link target="#s8-w17 #w236"/>
+      <link target="#s8-w18 #w237"/>
+      <link target="#s8-w19 #w238"/>
+      <link target="#s8-w20 #w239"/>
+      <link target="#s8-w21 #w240"/>
+      <link target="#s8-w22 #w241"/>
+      <link target="#s8-w23 #w243"/>
+      <link target="#s8-w24 #w244"/>
+      <link target="#s8-w25 #w245"/>
+      <link target="#s8-w26 #w246"/>
+      <link target="#s8-w27 #w247"/>
+      <link target="#s8-w28 #w248"/>
+      <link target="#s8-w29 #w249"/>
+      <link target="#s8-w30 #w251"/>
+      <link target="#s8-w31 #w252"/>
+      <link target="#s8-w32 #w250"/>
+
+      <!-- s9 <-> t10 -->
+      <link target="#s9-w1 #w253"/>
+      <link target="#s9-w2 #w254"/>
+      <link target="#s9-w3 #w257"/>
+      <link target="#s9-w4 #w255"/>
+      <link target="#s9-w5 #w261"/>
+      <link target="#s9-w6 #w259 #w258"/>
+      <link target="#s9-w7 #w260"/>
+      <link target="#s9-w8 #w261"/>
+      <link target="#s9-w9 #w258"/>
+      <link target="#s9-w10 #w260"/>
+      <link target="#s9-w11 #w261"/>
+      <link target="#s9-w12 #w262"/>
+      <link target="#s9-w13 #w263"/>
+      <link target="#s9-w14 #w261"/>
+      <link target="#s9-w15 #w264"/>
+
+      <!-- s10 <-> t11 -->
+      <link target="#s10-w1 #w265"/>
+      <link target="#s10-w2 #w266"/>
+      <link target="#s10-w3 #w268"/>
+      <link target="#s10-w4 #w269"/>
+      <link target="#s10-w5 #w270"/>
+      <link target="#s10-w6 #w273"/>
+      <link target="#s10-w7 #w271"/>
+      <link target="#s10-w8 #w274"/>
+      <link target="#s10-w9 #w275"/>
+      <link target="#s10-w10 #w276"/>
+      <link target="#s10-w11 #w277"/>
+      <link target="#s10-w12 #w278"/>
+      <link target="#s10-w13 #w279"/>
+      <link target="#s10-w14 #w279"/>
+      <link target="#s10-w15 #w280"/>
+      <link target="#s10-w16 #w281"/>
+      <link target="#s10-w17 #w282"/>
+      <link target="#s10-w18 #w283"/>
+      <link target="#s10-w19 #w284"/>
+      <link target="#s10-w20 #w285"/>
+      <link target="#s10-w21 #w287"/>
+      <link target="#s10-w22 #w286"/>
+      <link target="#s10-w23 #w287"/>
+      <link target="#s10-w24 #w288"/>
+      <link target="#s10-w25 #w289"/>
+      <link target="#s10-w26 #w290"/>
+      <link target="#s10-w27 #w291"/>
+      <link target="#s10-w28 #w292"/>
+      <link target="#s10-w29 #w293"/>
+      <link target="#s10-w30 #w294"/>
+      <link target="#s10-w31 #w295"/>
+      <link target="#s10-w32 #w296"/>
+      <link target="#s10-w33 #w297"/>
+      <link target="#s10-w34 #w298"/>
+      <link target="#s10-w35 #w299"/>
+      <link target="#s10-w36 #w300"/>
+      <link target="#s10-w37 #w302"/>
+      <link target="#s10-w38 #w301"/>
     </linkGrp>
-    <note xml:id="n1" type="philological" target="#s5-w2" resp="#editor">The original text reads <quote>"j'avois" </quote> (I had), but the editor has corrected it to "j'avais" (I had), to conform wtih modren spelling convetions.</note>
+    <note xml:id="n1" type="philological" target="#s5-w2" resp="#editor">The original text reads <quote>"j'avois" </quote> (I had), but the editor has corrected it to "j'avais" (I had), to conform wtih modren spelling convetions.
+      <bibl corresp="#bib_avais"> <title>avais</title></bibl>
+      </note>
+   <note xml:id="n2" type="historical" target="#s5-w11" resp="#editor">The text reads <quote>"l'Empereur"</quote> which refers to the Holy Roman Emperor, Leopold II
+      <bibl corresp="#bib_leopold_ii"> <title> Leopold II, Holy Roman Emperor</title> </bibl>
+    </note>
+<note xml:id="n3" type="intertextual" target="#s10-w10 #s10-w11 #s10-w12 #s10-w13 #s10-w14 #s10-w15 #s10-w16" resp="#editor">The text reads <quote>"à l'époque que j'ai fixée "</quote> which refers to the time something was changed outside of this doctument.
+      <bibl corresp="#bib_treir"> <title> Elector of Trier</title> </bibl>
+    </note>
   </standOff>
 </TEI>

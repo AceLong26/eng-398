@@ -6,17 +6,21 @@
         <title>Modern english translation: Edition of Louis XVI's Letter to the Assemblée Nationale (31 December 1791)</title>
         <author key="Louis_XVI">Louis XVI, King of France (1754–1793)</author>
         <editor>Ace Long</editor>
-      </titleStmt>  
+        <respStmt>
+          <resp>English translation and tokenization</resp>
+          <name>Ace Long</name>
+        </respStmt>
+      </titleStmt>
       <publicationStmt>
-       
+
       </publicationStmt>
       <sourceDesc>
         <msDesc>
           <msIdentifier>
-          
+
             <repository ref="https://viaf.org/en/viaf/121010765">British Library</repository>
             <collection>Stefan Zweig Collection</collection>
-            
+
           </msIdentifier>
         </msDesc>
       </sourceDesc>
@@ -123,7 +127,7 @@
           <w xml:id="w76">two</w>
           <w xml:id="w77">allies</w><pc>.</pc>
         </s>
-        
+
         <s xml:id="t6">
           <w xml:id="w78">I</w>
           <w xml:id="w79">like</w>
@@ -222,10 +226,151 @@
           <w xml:id="w169">set</w>
           <w xml:id="w170">the</w>
           <w xml:id="w171">example</w><pc>.</pc>
+      </s>
+      <s xml:id="t8">
+          <w xml:id="w172">In</w>
+          <w xml:id="w173">the</w>
+          <w xml:id="w174">response</w>
+          <w xml:id="w175">that</w>
+          <w xml:id="w176">i</w>
+          <w xml:id="w177">make</w>
+          <w xml:id="w178">to</w>
+          <w xml:id="w179">the</w>
+          <w xml:id="w180">Emperor</w>
+          <pc>,</pc>
+          <w xml:id="w181">I</w>
+          <w xml:id="w182">repeat</w>
+          <w xml:id="w183">to</w>
+          <w xml:id="w184">him</w>
+          <w xml:id="w185">that</w>
+          <w xml:id="w186">I</w>
+          <w xml:id="w187">have</w>
+          <w xml:id="w188">not</w>
+          <w xml:id="w189">asked</w>
+          <w xml:id="w190">for</w>
+          <w xml:id="w191">anything</w>
+          <w xml:id="w192">that</w>
+          <w xml:id="w193">was</w>
+          <w xml:id="w194">not</w>
+          <w xml:id="w195">in</w>
+          <w xml:id="w196">all</w>
+          <w xml:id="w197">fairness</w>
+          <w xml:id="w198">due</w>
+          <w xml:id="w199">to</w>
+          <w xml:id="w200">the</w>
+          <w xml:id="w201">Elector</w>
+          <w xml:id="w202">of</w>
+          <w xml:id="w203">Trier</w>
+          <w xml:id="w204">and</w>
+          <w xml:id="w205">that</w>
+          <w xml:id="w206">there</w>
+          <w xml:id="w207">was</w>
+          <w xml:id="w208">nothing</w>
+          <w xml:id="w209">for</w>
+          <w xml:id="w210">which</w>
+          <w xml:id="w211">the</w>
+          <w xml:id="w212">Emperor</w>
+          <w xml:id="w213">himself</w>
+          <w xml:id="w214">had</w>
+          <w xml:id="w215">not</w>
+          <w xml:id="w216">set</w>
+          <w xml:id="w217">the</w>
+          <w xml:id="w218">example</w>
+          <pc>.</pc>
         </s>
-       
-    
-        
+        <s xml:id="t9">
+          <w xml:id="w219">I</w>
+          <w xml:id="w220">remind</w>
+          <w xml:id="w221">him</w>
+          <w xml:id="w222">of</w>
+          <w xml:id="w223">the</w>
+          <w xml:id="w224">care</w>
+          <w xml:id="w225">that</w>
+          <w xml:id="w226">the</w>
+          <w xml:id="w227">French</w>
+          <w xml:id="w228">Nation</w>
+          <w xml:id="w229">has</w>
+          <w xml:id="w230">taken</w>
+          <w xml:id="w231">to</w>
+          <w xml:id="w232">prevent</w>
+          <w xml:id="w233">at</w>
+          <w xml:id="w234">the</w>
+          <w xml:id="w235">outset</w>
+          <w xml:id="w236">the</w>
+          <w xml:id="w237">gatherings</w>
+          <w xml:id="w238">of</w>
+          <w xml:id="w239">Brabantines</w>
+          <w xml:id="w240">who</w>
+          <w xml:id="w241">appeared</w>
+          <w xml:id="w242">to</w>
+          <w xml:id="w243">want</w>
+          <w xml:id="w244">to</w>
+          <w xml:id="w245">form</w>
+          <w xml:id="w246">in</w>
+          <w xml:id="w247">the</w>
+          <w xml:id="w248">vicinity</w>
+          <w xml:id="w249">of</w>
+          <w xml:id="w250">the</w>
+          <w xml:id="w251">Austrian</w>
+          <w xml:id="w252">Netherlands</w>
+          <pc>.</pc>
+        </s>
+          <s xml:id="t10">
+            <w xml:id="w253">Finally</w>
+            <pc>,</pc>
+            <w xml:id="w254">I</w>
+            <w xml:id="w255">renew</w>
+            <w xml:id="w256">to</w>
+            <w xml:id="w257">him</w>
+            <w xml:id="w258">France's</w>
+            <w xml:id="w259">wish</w>
+            <w xml:id="w260">for</w>
+            <w xml:id="w261">the</w>
+            <w xml:id="w262">preservation</w>
+            <w xml:id="w263">of</w>
+            <w xml:id="w264">peace</w>
+            <pc>.</pc>
+          </s>
+          <s xml:id="t11">
+            <w xml:id="w265">but</w>
+            <w xml:id="w266">at</w>
+            <w xml:id="w267">the</w>
+            <w xml:id="w268">same</w>
+            <w xml:id="w269">time</w><pc>,</pc>
+            <w xml:id="w270">I</w>
+            <w xml:id="w271">declare</w>
+            <w xml:id="w272">to</w>
+            <w xml:id="w273">him</w>
+            <w xml:id="w274">that</w>
+            <w xml:id="w275">if</w>
+            <w xml:id="w276">by</w>
+            <w xml:id="w277">the</w>
+            <w xml:id="w278">time</w>
+            <w xml:id="w279">I</w>
+            <w xml:id="w280">have</w>
+            <w xml:id="w281">set</w>
+            <w xml:id="w282">the</w>
+            <w xml:id="w283">Elector</w>
+            <w xml:id="w284">of</w>
+            <w xml:id="w285">Trier</w>
+            <w xml:id="w286">has</w>
+            <w xml:id="w287">not</w>
+            <w xml:id="w288">effectively</w>
+            <w xml:id="w289">and</w>
+            <w xml:id="w290">genuinely</w>
+            <w xml:id="w291">dispersed</w>
+            <w xml:id="w292">the</w>
+            <w xml:id="w293">gatherings</w>
+            <w xml:id="w294">that</w>
+            <w xml:id="w295">exist</w>
+            <w xml:id="w296">in</w>
+            <w xml:id="w297">his</w>
+            <w xml:id="w298">States</w><pc>,</pc>
+            <w xml:id="w299">nothing</w>
+            <w xml:id="w300">will</w>
+            <w xml:id="w301">stop</w>
+            <w xml:id="w302">me</w>
+          </s>
       </p>
     </body>
   </text>

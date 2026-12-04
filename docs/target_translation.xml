@@ -12,15 +12,12 @@
         </respStmt>
       </titleStmt>
       <publicationStmt>
-
       </publicationStmt>
       <sourceDesc>
         <msDesc>
           <msIdentifier>
-
             <repository ref="https://viaf.org/en/viaf/121010765">British Library</repository>
             <collection>Stefan Zweig Collection</collection>
-
           </msIdentifier>
         </msDesc>
       </sourceDesc>
@@ -28,7 +25,7 @@
   </teiHeader>
   <text xml:lang="en">
     <body>
-        <pb n="1" facs="#Front_page"/>
+      <pb n="1" facs="#Front_page"/>
       <p>
         <s xml:id="t1">
           <w xml:id="w1">To</w>
@@ -226,8 +223,9 @@
           <w xml:id="w169">set</w>
           <w xml:id="w170">the</w>
           <w xml:id="w171">example</w><pc>.</pc>
-      </s>
-      <s xml:id="t8">
+        </s>
+
+        <s xml:id="t8">
           <w xml:id="w172">In</w>
           <w xml:id="w173">the</w>
           <w xml:id="w174">response</w>
@@ -274,9 +272,9 @@
           <w xml:id="w215">not</w>
           <w xml:id="w216">set</w>
           <w xml:id="w217">the</w>
-          <w xml:id="w218">example</w>
-          <pc>.</pc>
+          <w xml:id="w218">example</w><pc>.</pc>
         </s>
+
         <s xml:id="t9">
           <w xml:id="w219">I</w>
           <w xml:id="w220">remind</w>
@@ -311,65 +309,64 @@
           <w xml:id="w249">of</w>
           <w xml:id="w250">the</w>
           <w xml:id="w251">Austrian</w>
-          <w xml:id="w252">Netherlands</w>
-          <pc>.</pc>
+          <w xml:id="w252">Netherlands</w><pc>.</pc>
         </s>
-          <s xml:id="t10">
-            <w xml:id="w253">Finally</w>
-            <pc>,</pc>
-            <w xml:id="w254">I</w>
-            <w xml:id="w255">renew</w>
-            <w xml:id="w256">to</w>
-            <w xml:id="w257">him</w>
-            <w xml:id="w258">France's</w>
-            <w xml:id="w259">wish</w>
-            <w xml:id="w260">for</w>
-            <w xml:id="w261">the</w>
-            <w xml:id="w262">preservation</w>
-            <w xml:id="w263">of</w>
-            <w xml:id="w264">peace</w>
-            <pc>.</pc>
-          </s>
-          <s xml:id="t11">
-            <w xml:id="w265">but</w>
-            <w xml:id="w266">at</w>
-            <w xml:id="w267">the</w>
-            <w xml:id="w268">same</w>
-            <w xml:id="w269">time</w><pc>,</pc>
-            <w xml:id="w270">I</w>
-            <w xml:id="w271">declare</w>
-            <w xml:id="w272">to</w>
-            <w xml:id="w273">him</w>
-            <w xml:id="w274">that</w>
-            <w xml:id="w275">if</w>
-            <w xml:id="w276">by</w>
-            <w xml:id="w277">the</w>
-            <w xml:id="w278">time</w>
-            <w xml:id="w279">I</w>
-            <w xml:id="w280">have</w>
-            <w xml:id="w281">set</w>
-            <w xml:id="w282">the</w>
-            <w xml:id="w283">Elector</w>
-            <w xml:id="w284">of</w>
-            <w xml:id="w285">Trier</w>
-            <w xml:id="w286">has</w>
-            <w xml:id="w287">not</w>
-            <w xml:id="w288">effectively</w>
-            <w xml:id="w289">and</w>
-            <w xml:id="w290">genuinely</w>
-            <w xml:id="w291">dispersed</w>
-            <w xml:id="w292">the</w>
-            <w xml:id="w293">gatherings</w>
-            <w xml:id="w294">that</w>
-            <w xml:id="w295">exist</w>
-            <w xml:id="w296">in</w>
-            <w xml:id="w297">his</w>
-            <w xml:id="w298">States</w><pc>,</pc>
-            <w xml:id="w299">nothing</w>
-            <w xml:id="w300">will</w>
-            <w xml:id="w301">stop</w>
-            <w xml:id="w302">me</w>
-          </s>
+
+        <s xml:id="t10">
+          <w xml:id="w253">Finally</w><pc>,</pc>
+          <w xml:id="w254">I</w>
+          <w xml:id="w255">renew</w>
+          <w xml:id="w256">to</w>
+          <w xml:id="w257">him</w>
+          <w xml:id="w258">France's</w>
+          <w xml:id="w259">wish</w>
+          <w xml:id="w260">for</w>
+          <w xml:id="w261">the</w>
+          <w xml:id="w262">preservation</w>
+          <w xml:id="w263">of</w>
+          <w xml:id="w264">peace</w><pc>.</pc>
+        </s>
+
+        <s xml:id="t11">
+          <w xml:id="w265">but</w>
+          <w xml:id="w266">at</w>
+          <w xml:id="w267">the</w>
+          <w xml:id="w268">same</w>
+          <w xml:id="w269">time</w><pc>,</pc>
+          <w xml:id="w270">I</w>
+          <w xml:id="w271">declare</w>
+          <w xml:id="w272">to</w>
+          <w xml:id="w273">him</w>
+          <w xml:id="w274">that</w>
+          <w xml:id="w275">if</w>
+          <w xml:id="w276">by</w>
+          <w xml:id="w277">the</w>
+          <w xml:id="w278">time</w>
+          <w xml:id="w279">I</w>
+          <w xml:id="w280">have</w>
+          <w xml:id="w281">set</w>
+          <w xml:id="w282">the</w>
+          <w xml:id="w283">Elector</w>
+          <w xml:id="w284">of</w>
+          <w xml:id="w285">Trier</w>
+          <w xml:id="w286">has</w>
+          <w xml:id="w287">not</w>
+          <w xml:id="w288">effectively</w>
+          <w xml:id="w289">and</w>
+          <w xml:id="w290">genuinely</w>
+          <w xml:id="w291">dispersed</w>
+          <w xml:id="w292">the</w>
+          <w xml:id="w293">gatherings</w>
+          <w xml:id="w294">that</w>
+          <w xml:id="w295">exist</w>
+          <w xml:id="w296">in</w>
+          <w xml:id="w297">his</w>
+          <w xml:id="w298">States</w><pc>,</pc>
+          <w xml:id="w299">nothing</w>
+          <w xml:id="w300">will</w>
+          <w xml:id="w301">stop</w>
+          <w xml:id="w302">me</w>
+        </s>
       </p>
     </body>
   </text>
